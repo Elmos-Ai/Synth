@@ -1,0 +1,3 @@
+C:/Users/elmos/Desktop/cv/test-devops/synth/synth/cmake-build-debug/CMakeFiles/tuto.dir
+C:/Users/elmos/Desktop/cv/test-devops/synth/synth/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/elmos/Desktop/cv/test-devops/synth/synth/cmake-build-debug/CMakeFiles/rebuild_cache.dir
