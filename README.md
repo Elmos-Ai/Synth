@@ -38,6 +38,6 @@ The program provides a simple graphical interface to control the different sound
 ## Preview
 
 <p align="center">
-  <img src="synth-img/interface.png" alt="Synth Interface Preview" width="600"/><br>
+  <img src="img/interface.png" alt="Synth Interface Preview" width="600"/><br>
   <em>Demonstration of the synth’s real-time controls (attack, release, and filter modulation)</em>
 </p>
